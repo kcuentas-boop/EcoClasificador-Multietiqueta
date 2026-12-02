@@ -1,0 +1,7 @@
+# Solo se suben el código y los resultados; todo lo demás se ignora
+/*
+!/.gitignore
+!/README.md
+!/EcoClasificador_Multietiqueta.ipynb
+!/Probar_Modelo.ipynb
+!/resultados/

@@ -1,0 +1,108 @@
+{
+  "globales": {
+    "F1 micro": 0.9288108854269375,
+    "F1 macro": 0.9289975174834759,
+    "F1 ponderado": 0.9287819980543902,
+    "F1 por muestra": 0.9304857142857142,
+    "Precision micro": 0.9275305238282788,
+    "Precision macro": 0.9285826929828659,
+    "Recall micro": 0.9300947867298578,
+    "Recall macro": 0.9307126804779982,
+    "Hamming loss": 0.06016666666666667,
+    "Exact match (subset accuracy)": 0.751,
+    "Jaccard por muestra": 0.8984166666666668,
+    "ROC-AUC micro": 0.9829000785334112,
+    "ROC-AUC macro": 0.9853593356060132,
+    "mAP micro": 0.9761191436218905,
+    "mAP macro": 0.9800597657499779,
+    "LRAP": 0.9704874999999998,
+    "Coverage error": 2.75,
+    "Ranking loss": 0.035094444444444435,
+    "Accuracy top-1 fotos individuales": 0.9315789473684211
+  },
+  "por_clase": [
+    {
+      "clase": "Cartón",
+      "umbral": 0.1,
+      "precision": 0.9591346153846154,
+      "recall": 0.9322429906542056,
+      "f1": 0.9454976303317536,
+      "accuracy": 0.954,
+      "roc_auc": 0.99194905561728,
+      "ap": 0.9906668654299886,
+      "soporte": 428.0
+    },
+    {
+      "clase": "Vidrio",
+      "umbral": 0.45,
+      "precision": 0.9434889434889435,
+      "recall": 0.8888888888888888,
+      "f1": 0.9153754469606674,
+      "accuracy": 0.929,
+      "roc_auc": 0.981294014084507,
+      "ap": 0.9789337031450742,
+      "soporte": 432.0
+    },
+    {
+      "clase": "Metal",
+      "umbral": 0.3,
+      "precision": 0.879746835443038,
+      "recall": 0.972027972027972,
+      "f1": 0.9235880398671097,
+      "accuracy": 0.931,
+      "roc_auc": 0.9866712388603808,
+      "ap": 0.9818734995375108,
+      "soporte": 429.0
+    },
+    {
+      "clase": "Papel",
+      "umbral": 0.7,
+      "precision": 0.9219143576826196,
+      "recall": 0.9432989690721649,
+      "f1": 0.932484076433121,
+      "accuracy": 0.947,
+      "roc_auc": 0.9819250724344721,
+      "ap": 0.9653131070989646,
+      "soporte": 388.0
+    },
+    {
+      "clase": "Plástico",
+      "umbral": 0.4,
+      "precision": 0.9396751740139211,
+      "recall": 0.9020044543429844,
+      "f1": 0.9204545454545454,
+      "accuracy": 0.93,
+      "roc_auc": 0.9802020218351731,
+      "ap": 0.9777264021631515,
+      "soporte": 449.0
+    },
+    {
+      "clase": "Otros",
+      "umbral": 0.15,
+      "precision": 0.927536231884058,
+      "recall": 0.9458128078817734,
+      "f1": 0.9365853658536586,
+      "accuracy": 0.948,
+      "roc_auc": 0.990114610804266,
+      "ap": 0.9858450171251778,
+      "soporte": 406.0
+    }
+  ],
+  "config": {
+    "modelo": "resnet18",
+    "img_size": 224,
+    "batch_size": 32,
+    "num_workers": 0,
+    "epocas_fase1": 3,
+    "lr_fase1": 0.001,
+    "epocas_fase2": 20,
+    "lr_fase2": 0.0001,
+    "weight_decay": 0.0001,
+    "paciencia": 5,
+    "muestras_por_epoca": 4000,
+    "muestras_val": 800,
+    "muestras_test": 1000,
+    "prob_individual": 0.25,
+    "max_objetos": 4
+  }
+}
